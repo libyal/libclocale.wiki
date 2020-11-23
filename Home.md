@@ -2,7 +2,6 @@ libclocale is a library for cross-platform C locale functions.
 
 Project information:
 
-
 * Status: alpha
 * Licence: LGPLv3+
 
